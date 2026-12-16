@@ -3,28 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Cube Inc – Serveur Minecraft</title>
+<meta name="claude:search" content="Page d’accueil du serveur Minecraft Cube Inc, sur un fond violet inspiré de l’End avec des particules flottantes et des yeux d’Enderman qui brillent. Boutons en pixels pour copier l’adresse du serveur et rejoindre le Discord. Style sombre, moderne et ludique. Sous l’écran d’accueil, un guide en trois étapes avec un aperçu de l’écran Minecraft pour ajouter le serveur, et un pied de page. Une démo animée montre l’ajout du serveur dans Minecraft, de la liste de serveurs jusqu’à un rappel des touches de base pour les nouveaux joueurs.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Serveur Minecraft Cube Inc. Copie l’adresse play.mc-connect.cloud et rejoins le Discord.">
-<meta name="theme-color" content="#7c3aed">
-<link rel="canonical" href="https://mc-connect.cloud/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Cube Inc">
-<meta property="og:title" content="Cube Inc – Serveur Minecraft">
-<meta property="og:description" content="Rejoins l’aventure sur play.mc-connect.cloud">
-<meta property="og:url" content="https://mc-connect.cloud/">
-<meta property="og:image" content="https://mc-connect.cloud/og-image.jpg?v=3">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cube Inc : un Enderman dans le royaume de l’End, au-dessus du logo du serveur">
-<meta property="og:locale" content="fr_CA">
-<meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cube Inc – Serveur Minecraft">
-<meta name="twitter:description" content="Rejoins l’aventure sur play.mc-connect.cloud">
-<meta name="twitter:image" content="https://mc-connect.cloud/og-image.jpg?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
@@ -98,7 +78,7 @@ body{
 .glow:hover{filter:drop-shadow(0 0 22px rgba(192,132,252,.8))}
 .glow:active{transform:translateY(2px)}
 .glow.fit{width:auto}
-.ip,.{
+.ip,.discord{
   clip-path:var(--cut); border:3px solid #06020d; font-family:inherit; color:var(--ink); cursor:pointer;
   box-shadow:inset 3px 3px 0 rgba(233,213,255,.22), inset -3px -3px 0 rgba(0,0,0,.5);
 }
@@ -116,12 +96,12 @@ body{
   box-shadow:inset 2px 2px 0 rgba(255,255,255,.35), inset -2px -2px 0 rgba(0,0,0,.35);
 }
 .ip.ok .act{background:linear-gradient(#34d399,#059669)}
-.{
+.discord{
   display:inline-flex; align-items:center; gap:12px; padding:13px 26px; text-decoration:none; font-weight:700; font-size:1.08rem;
   background:linear-gradient(#6d4be8,#4a2fb8);
 }
-.glow:hover .{background:linear-gradient(#7d5cf5,#5638cc)}
-. svg{width:22px; height:22px; fill:currentColor}
+.glow:hover .discord{background:linear-gradient(#7d5cf5,#5638cc)}
+.discord svg{width:22px; height:22px; fill:currentColor}
 
 /* Étapes pour rejoindre */
 .steps{display:flex; flex-wrap:nowrap; justify-content:center; width:100%; gap:clamp(4px,1.6vw,8px); margin:2px 0 0; padding:0; list-style:none}
@@ -280,7 +260,7 @@ button,a{touch-action:manipulation; -webkit-tap-highlight-color:transparent}
   .addr{flex:1 1 0; min-width:0; white-space:nowrap; overflow-wrap:normal; font-size:clamp(.82rem,4.7vw,1.25rem)}
   .act{flex:1 0 100%; padding:10px 0; font-size:.95rem}
   .glow.fit{width:100%}
-  .glow.fit .{display:flex; width:100%; justify-content:center; padding:12px 16px; font-size:.95rem}
+  .glow.fit .discord{display:flex; width:100%; justify-content:center; padding:12px 16px; font-size:.95rem}
   .guide{padding-left:16px; padding-right:16px}
   .cols{gap:34px}
   .how li{gap:14px}
